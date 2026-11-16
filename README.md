@@ -16,12 +16,12 @@ mode with power-ups.
 
 ## Play it
 
-- **In your browser:** [trysac.github.io/Unity-Basic-PingPong-Game](https://trysac.github.io/Unity-Basic-PingPong-Game/)
+- **In your browser:** [trysac.github.io/g016-retro-rally](https://trysac.github.io/g016-retro-rally/)
 - **On itch.io:** [trysac.itch.io/retro-rally](https://trysac.itch.io/retro-rally)
 - **Get the code:** fork this repository, or clone it:
 
   ```bash
-  git clone https://github.com/Trysac/Unity-Basic-PingPong-Game.git
+  git clone https://github.com/Trysac/g016-retro-rally.git
   ```
 
 ## Run it
